@@ -1,0 +1,462 @@
+[
+  {
+    "path": "asset_manifest.json",
+    "bytes": 3631,
+    "sha256": "b7704ffdfaa93225bb87b9f2aeaec6ab97c78ae21f435b0df0a8b15748dca43e"
+  },
+  {
+    "path": "Exports/WG_01_Greenhouse.fbx",
+    "bytes": 5444540,
+    "sha256": "fd9413aac0ace291d1b9c9f19329b10df7b57fbc0cd0e54bb3e9f33042cc3892"
+  },
+  {
+    "path": "Exports/WG_02_StarTree.fbx",
+    "bytes": 33805740,
+    "sha256": "ae50d08c053b9e2412f027613c7447e1b69b243fd7e61f26d51af3ffb1fd4d9c"
+  },
+  {
+    "path": "Exports/WG_03_VineBridge.fbx",
+    "bytes": 2411932,
+    "sha256": "310219efa0fdbb85e0cfb4c7e40e5a4338b0942ce00801ca5b4560ab93181343"
+  },
+  {
+    "path": "Exports/WG_04_FloatingIsland.fbx",
+    "bytes": 2473468,
+    "sha256": "bf1879ea1d71d6c6e6cc4e26738d53260c8dfe137ca91fe1d1f4c4c56c7f0747"
+  },
+  {
+    "path": "Exports/WG_05_Moonbell.fbx",
+    "bytes": 3827148,
+    "sha256": "1517ecbce44b4864323deb1eb1fac011939f26ddb07cc24f2fa24f4bc549defe"
+  },
+  {
+    "path": "Exports/WG_06_Sunlily.fbx",
+    "bytes": 297084,
+    "sha256": "909f42d5ab07a6003c30f7a48537bba097d963db5442b1c9de658edd5e5d03da"
+  },
+  {
+    "path": "Exports/WG_07_Wisteria.fbx",
+    "bytes": 6870828,
+    "sha256": "ef225e67ef3edce71ee2b6e433f3cafb6f7a00a4d5fc92e369f735af458b9b86"
+  },
+  {
+    "path": "Exports/WG_08_MoonwaterCan.fbx",
+    "bytes": 416604,
+    "sha256": "9909fcfa2c7cec5a23974b13c6ac95ac932c00740425b58c55aaeda65cbc7761"
+  },
+  {
+    "path": "Exports/WG_09_SunMirrorAltar.fbx",
+    "bytes": 898188,
+    "sha256": "44c023b93169a0d1f7327074286a82facf10f1f4b9384bb433e989a0445b4d43"
+  },
+  {
+    "path": "Exports/WG_10_StarLantern.fbx",
+    "bytes": 258236,
+    "sha256": "cc98d833d0f2877725e094dc3a27bea9d721f35d3f736214d2edbf48dea98382"
+  },
+  {
+    "path": "Exports/WG_11_ObservatoryGazebo.fbx",
+    "bytes": 2308796,
+    "sha256": "1e5b2941c5de0b62c3c7eeb69c9388ae0f6e5920334fc8a67f29c37ce017d288"
+  },
+  {
+    "path": "Exports/WG_12_BrassTelescope.fbx",
+    "bytes": 502140,
+    "sha256": "00bebcce99c9745267d5b99758a43bce17e2f5a142236d40b1e636a649e0de4d"
+  },
+  {
+    "path": "Exports/WG_13_StoneKit.fbx",
+    "bytes": 122412,
+    "sha256": "edacf68c4c6e643dedf787dd5da3b5513deaa2b13edbca9214ad687d9e500ca2"
+  },
+  {
+    "path": "Exports/WG_14_FairyWitch.fbx",
+    "bytes": 1889628,
+    "sha256": "855012c57aa664abcd563b0fa603721639efc5f9163385a721c89fb0ac42e033"
+  },
+  {
+    "path": "Previews/All14_Overview.jpg",
+    "bytes": 494431,
+    "sha256": "48e343f40bd59593e95c406070315bfc3fc9587380c2303fa4246e2b40581b0f"
+  },
+  {
+    "path": "Previews/FirstPerson_Greenhouse.png",
+    "bytes": 4183893,
+    "sha256": "3bf8f8c3276d6abf64cdaa9cda1e99905660d2bd79fbb03fa02df360249b82bf"
+  },
+  {
+    "path": "Previews/FirstPerson_Tree.png",
+    "bytes": 3893940,
+    "sha256": "2596f8cd3ea66fbd9eafc32e4e79a8745164164646f66d4c286103693e083c5f"
+  },
+  {
+    "path": "Previews/Garden_Assembled.png",
+    "bytes": 3323730,
+    "sha256": "976afc82dab10966bfedc770543b26c7fe3c13f11634f7266d6dea446437a710"
+  },
+  {
+    "path": "Previews/Turnarounds_1.jpg",
+    "bytes": 514157,
+    "sha256": "62be3e3a9466ea5edce0ae14b9185d57cdde8477a9fe45d936fec13bca10c83e"
+  },
+  {
+    "path": "Previews/Turnarounds_2.jpg",
+    "bytes": 476409,
+    "sha256": "8cb02cfd555469870cdde64e228162c78320b555f9be8e98fa580997b8974634"
+  },
+  {
+    "path": "Previews/Turnarounds_3.jpg",
+    "bytes": 510821,
+    "sha256": "2c76bbc0d9abc3cdbb64ccd3c6bb5a296bcadd5a5cabf5bf08fbede74d9e4f8a"
+  },
+  {
+    "path": "Previews/Turnarounds_4.jpg",
+    "bytes": 213650,
+    "sha256": "313d8a00dd796a8128e8f7ac1f7f08477525cf112d7469b6a9eef01d6ec3152c"
+  },
+  {
+    "path": "Previews/WG_01_Greenhouse_Back.png",
+    "bytes": 1510248,
+    "sha256": "16fb8569930686c84e2c8e83469839a1760c871f0693adb96cef95ea4286a83f"
+  },
+  {
+    "path": "Previews/WG_01_Greenhouse_Beauty.png",
+    "bytes": 1732064,
+    "sha256": "92ce92d4f332d7e50d44e9f6092439309b65d308ee75d47275ce2800cef39b38"
+  },
+  {
+    "path": "Previews/WG_01_Greenhouse_Front.png",
+    "bytes": 1549149,
+    "sha256": "9ea6b41a9a4fc2c1b5e1d36184c70071339c821127b2accdb521915eba806ea7"
+  },
+  {
+    "path": "Previews/WG_01_Greenhouse_Side.png",
+    "bytes": 1534721,
+    "sha256": "e01bf05a98bd1e90d80200a2f2f1bca89c13c08f3cf2d042df467a1d59a3484d"
+  },
+  {
+    "path": "Previews/WG_02_StarTree_Back.png",
+    "bytes": 1584190,
+    "sha256": "82a16bcd1ed51374d3cce8f0af651eae6d4cac30b539abf2b52ff6a8f2237b45"
+  },
+  {
+    "path": "Previews/WG_02_StarTree_Beauty.png",
+    "bytes": 1824438,
+    "sha256": "551816db113d896895df277b8d5ac87d42ffacdef939bbd3ecf816321e726831"
+  },
+  {
+    "path": "Previews/WG_02_StarTree_Front.png",
+    "bytes": 1572303,
+    "sha256": "ba5b58bd3a395dcc8c2fe440bf41f55ed9e222019a26de716223aebc6683e7af"
+  },
+  {
+    "path": "Previews/WG_02_StarTree_Side.png",
+    "bytes": 1600472,
+    "sha256": "3c5a45f2d3c5d19e6da535192503519774cc7b04bc7b569df3a1bb90a46bf472"
+  },
+  {
+    "path": "Previews/WG_03_VineBridge_Back.png",
+    "bytes": 1260708,
+    "sha256": "26b4a850283778e69962becb25bc415b0bb881d55a750c9af46a8e0c2c67c7fd"
+  },
+  {
+    "path": "Previews/WG_03_VineBridge_Beauty.png",
+    "bytes": 1390910,
+    "sha256": "f10560e8a6fbf52997b336b360381c9340f8d000be6899ac817364f1b3cf5c5c"
+  },
+  {
+    "path": "Previews/WG_03_VineBridge_Front.png",
+    "bytes": 1257378,
+    "sha256": "3c8812c155335a3bd11fd27a908a15dcd8f7de065e5084d7ac1cef13aef59465"
+  },
+  {
+    "path": "Previews/WG_03_VineBridge_Side.png",
+    "bytes": 1192671,
+    "sha256": "2bbece175421315adc1517c2523ecc4910802174434abcfee142dae2ce1db3ce"
+  },
+  {
+    "path": "Previews/WG_04_FloatingIsland_Back.png",
+    "bytes": 1300508,
+    "sha256": "2fbe43d8235b6600c841488243893072a04257b673855c7384379862da7697c2"
+  },
+  {
+    "path": "Previews/WG_04_FloatingIsland_Beauty.png",
+    "bytes": 1439113,
+    "sha256": "0aa1f23e322880d2e5f443251ed3a888b653e946542f1478796cb651bcf2c788"
+  },
+  {
+    "path": "Previews/WG_04_FloatingIsland_Front.png",
+    "bytes": 1289158,
+    "sha256": "59079bc31269bc724a0c0dc1f22bcac2cae08495f9970c8daf87d6bc4b53066e"
+  },
+  {
+    "path": "Previews/WG_04_FloatingIsland_Side.png",
+    "bytes": 1324365,
+    "sha256": "9a76e8d0319750ea04f9602853c344b28222562d8d0fd9aaee5ec92fbbe1cb26"
+  },
+  {
+    "path": "Previews/WG_05_Moonbell_Back.png",
+    "bytes": 1292271,
+    "sha256": "e3d4144aea853bcf2b4c4c6cf74a2f5e82cf5eafda37f19fbdfd90191f941797"
+  },
+  {
+    "path": "Previews/WG_05_Moonbell_Beauty.png",
+    "bytes": 1282593,
+    "sha256": "e9e18685b6eb388f3f8087ee1a19bb63db98b4ffd22a0a8a4962928ca5b1eab4"
+  },
+  {
+    "path": "Previews/WG_05_Moonbell_Front.png",
+    "bytes": 1279101,
+    "sha256": "0a4288e5f7e1699366fd4d8a3f34446705c20c91249d3e459301f8c3a90c3fc7"
+  },
+  {
+    "path": "Previews/WG_05_Moonbell_Side.png",
+    "bytes": 1245788,
+    "sha256": "3a6747051f3c183979237831915e6a1399cbffd7b9e51a203de3992f6f60c4df"
+  },
+  {
+    "path": "Previews/WG_06_Sunlily_Back.png",
+    "bytes": 1265646,
+    "sha256": "d7d176e90ce0ddfb15853a4306821352ee16b26898e593c56b0ee7930f2b40c7"
+  },
+  {
+    "path": "Previews/WG_06_Sunlily_Beauty.png",
+    "bytes": 1272016,
+    "sha256": "7cc461bfe94b071c431d4d4be2809ec2abff02e8bb96773594c421af435e365e"
+  },
+  {
+    "path": "Previews/WG_06_Sunlily_Front.png",
+    "bytes": 1253347,
+    "sha256": "c6c4ea15b987d1545cf2f98eff05d5cbe9a97faee3ef902ea0c597fafcb2d8f7"
+  },
+  {
+    "path": "Previews/WG_06_Sunlily_Side.png",
+    "bytes": 1229686,
+    "sha256": "18d2f5165943dc376379ed3575958f2ed109d4d0c9014757e8d8feb5f75a1b4b"
+  },
+  {
+    "path": "Previews/WG_07_Wisteria_Back.png",
+    "bytes": 1445453,
+    "sha256": "6dddc8f824392babe0eec8ab486e4dfc37103586bbf48b0dec418c5b4200b592"
+  },
+  {
+    "path": "Previews/WG_07_Wisteria_Beauty.png",
+    "bytes": 1460418,
+    "sha256": "0fc2941f82ac6c4aaccc0811826aef54e2eaf0eb409455483a875987aae511dd"
+  },
+  {
+    "path": "Previews/WG_07_Wisteria_Front.png",
+    "bytes": 1425845,
+    "sha256": "704ed658b5a30411c01eb33db8e38754ed86ac09cc1bf06d8b10f08b1e30b67e"
+  },
+  {
+    "path": "Previews/WG_07_Wisteria_Side.png",
+    "bytes": 1298926,
+    "sha256": "af54026f3acf778e46db6ddbbd3044406dece719ecf37a8b962224b8a11f861d"
+  },
+  {
+    "path": "Previews/WG_08_MoonwaterCan_Back.png",
+    "bytes": 1461437,
+    "sha256": "03397401c196ae38086aeb8dc4d854cfba7984f9b726e6cd1ba0b00b7b81e16d"
+  },
+  {
+    "path": "Previews/WG_08_MoonwaterCan_Beauty.png",
+    "bytes": 1488689,
+    "sha256": "30583a0704c236cb60efa899d5dd27367a1ff562317e1b2ac4062a2031ff4a30"
+  },
+  {
+    "path": "Previews/WG_08_MoonwaterCan_Front.png",
+    "bytes": 1433368,
+    "sha256": "4b9a229be97e3e47707e2e2ff0729bc5823bcab83ed05bd346f6d35f96b5e177"
+  },
+  {
+    "path": "Previews/WG_08_MoonwaterCan_Side.png",
+    "bytes": 1381144,
+    "sha256": "575bdadb3d8feaa65f75acb3a86797c36b292ba5c5656cfcfb96f120b47232c4"
+  },
+  {
+    "path": "Previews/WG_09_SunMirrorAltar_Back.png",
+    "bytes": 1374620,
+    "sha256": "a1355a625600e07e09c125fae3e6e8a00980b99cb0134e3bd903847e0ae592de"
+  },
+  {
+    "path": "Previews/WG_09_SunMirrorAltar_Beauty.png",
+    "bytes": 1454757,
+    "sha256": "2d892e2453fcfea8e8de52dc5268f8a75e24b6b77f3c0dc796d7d442662c3660"
+  },
+  {
+    "path": "Previews/WG_09_SunMirrorAltar_Front.png",
+    "bytes": 1350141,
+    "sha256": "1a255f98e77fb23e6b8403eda71907df9b1ab4c4cb19bf59e087932e58148d56"
+  },
+  {
+    "path": "Previews/WG_09_SunMirrorAltar_Side.png",
+    "bytes": 1265537,
+    "sha256": "c5f170232563c515bf971d57e458fdaebab2e406462375f5f90a0c8c1a31d975"
+  },
+  {
+    "path": "Previews/WG_10_StarLantern_Back.png",
+    "bytes": 1350236,
+    "sha256": "041e7d82d38cae4e41b9d3619c52d63b0a594f62f732b00b578d18e1b72da5c4"
+  },
+  {
+    "path": "Previews/WG_10_StarLantern_Beauty.png",
+    "bytes": 1385370,
+    "sha256": "745e07da80c05a4be8ab4a332b072ef4e3fc4b94045cd6ab2937a905dfbf6353"
+  },
+  {
+    "path": "Previews/WG_10_StarLantern_Front.png",
+    "bytes": 1332417,
+    "sha256": "6054c7a720a2f7f1be10586dacd09bf3e9932e16e418e548f12da1345f89118f"
+  },
+  {
+    "path": "Previews/WG_10_StarLantern_Side.png",
+    "bytes": 1319543,
+    "sha256": "0989e42e956248d7efa5133a66cb7efd590795c42b102a526cd3fdd675a413a0"
+  },
+  {
+    "path": "Previews/WG_11_ObservatoryGazebo_Back.png",
+    "bytes": 1422575,
+    "sha256": "37d9418cd24bf27ccf2130796137b1dba5b65b857882c71b8610e43d80234e6f"
+  },
+  {
+    "path": "Previews/WG_11_ObservatoryGazebo_Beauty.png",
+    "bytes": 1612988,
+    "sha256": "78dbbf3079b086564c6b4cf5ba44a25911519700439ed6e2a3ec9059be882424"
+  },
+  {
+    "path": "Previews/WG_11_ObservatoryGazebo_Front.png",
+    "bytes": 1394691,
+    "sha256": "0318c6c54f7c23d6587076b43035f948eb468c8994e3da8f6a90e5e38907d0b8"
+  },
+  {
+    "path": "Previews/WG_11_ObservatoryGazebo_Side.png",
+    "bytes": 1383910,
+    "sha256": "cf5bb7cdd6a887ba79e7ebebabbf1feb3f2563eaf4648c175d607ca1c438cb49"
+  },
+  {
+    "path": "Previews/WG_12_BrassTelescope_Back.png",
+    "bytes": 1309428,
+    "sha256": "2b1b7cd92403b2c1302fb5ce274e173250c9c3872f64caa0b3e21ec360540b22"
+  },
+  {
+    "path": "Previews/WG_12_BrassTelescope_Beauty.png",
+    "bytes": 1307489,
+    "sha256": "552beb8a0104e9f68ba9ba3e71445eea6727ee6024eb4e3e138d7b556aeec123"
+  },
+  {
+    "path": "Previews/WG_12_BrassTelescope_Front.png",
+    "bytes": 1286993,
+    "sha256": "275fc6a90871f28bd4cbf5cca78aa9a3d0212ca855b0f040849b25038fd2a1ea"
+  },
+  {
+    "path": "Previews/WG_12_BrassTelescope_Side.png",
+    "bytes": 1298681,
+    "sha256": "2d3fed49259191f017b30ccc0364c6c14fb73300302d93696a2818c6ca36c7cb"
+  },
+  {
+    "path": "Previews/WG_13_StoneKit_Back.png",
+    "bytes": 1180005,
+    "sha256": "1c95a8bbfdcfd0d89b731cc4594a7a10ea9ee20174bcbdf325c8baf37ffe227b"
+  },
+  {
+    "path": "Previews/WG_13_StoneKit_Beauty.png",
+    "bytes": 1298947,
+    "sha256": "e8396609b85bb58d1ce7e297a604c1f1c552db7c38664cebe3992e3121283f23"
+  },
+  {
+    "path": "Previews/WG_13_StoneKit_Front.png",
+    "bytes": 1187044,
+    "sha256": "3a2c97bee17cfeaf47f4c84efb2cc702dc5c1562453b17daefd8bd3a6922e280"
+  },
+  {
+    "path": "Previews/WG_13_StoneKit_Side.png",
+    "bytes": 1178359,
+    "sha256": "a1026f339dc7d3a6d9e3bc5eb683f001b56c5690e3937bdbe8b0d138b142c301"
+  },
+  {
+    "path": "Previews/WG_14_FairyWitch_Back.png",
+    "bytes": 1384455,
+    "sha256": "34215c6bfc2b9148265b9c57033da624ea081266c0805e46fd12c091e09b5d58"
+  },
+  {
+    "path": "Previews/WG_14_FairyWitch_Beauty.png",
+    "bytes": 1382549,
+    "sha256": "7ae184fadb89be3d4c1c31579ed178ad296014b95367fb5679024ac3dcfb4843"
+  },
+  {
+    "path": "Previews/WG_14_FairyWitch_Front.png",
+    "bytes": 1367444,
+    "sha256": "a710143290832bcb43d95fcd28013696e88cfe50f65082fd8055493431b6de88"
+  },
+  {
+    "path": "Previews/WG_14_FairyWitch_Side.png",
+    "bytes": 1283754,
+    "sha256": "3eda327be34daf93a67eba943c6717158a06222244fc5fff965fb7a1360b6ad3"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5303,
+    "sha256": "dcd86d90ffcfd2db6f8feaf5076cf336ac3ab5d129406657236d54baed713cb6"
+  },
+  {
+    "path": "Scripts/assemble_garden.py",
+    "bytes": 5181,
+    "sha256": "865ca1e6f1b01ab16dd03308ade7e6a6b4b5e6496f4f72b0be85b38b76d5ddc9"
+  },
+  {
+    "path": "Scripts/build_architecture.py",
+    "bytes": 8946,
+    "sha256": "02e42c99271e9ee89ae14325d8e66ca02efa87cceb2e64f4c411aab280fdc1ae"
+  },
+  {
+    "path": "Scripts/build_botanical.py",
+    "bytes": 8800,
+    "sha256": "d7ce928018a92d7d63a7a60bb6c6c8913b4719c2b7bc4312e6d60ad18c59495f"
+  },
+  {
+    "path": "Scripts/build_guide.py",
+    "bytes": 8172,
+    "sha256": "4cadd60abbe8ba9b1af5cb80a44783cf444b3fb9202d4e65a8860987ed6a3f44"
+  },
+  {
+    "path": "Scripts/build_props.py",
+    "bytes": 8783,
+    "sha256": "f02524a4d20ee37e6b59d639058a16088c0595c93aa89400986db6fba22dbd2e"
+  },
+  {
+    "path": "Scripts/finish_library.py",
+    "bytes": 2336,
+    "sha256": "104f64021f0b2e49f6a135e0bb5008604146344e2e48f2441da9d92ffd6643a2"
+  },
+  {
+    "path": "Scripts/garden_lib.py",
+    "bytes": 10859,
+    "sha256": "6ca2f8b8c8fb7a421572e782ff720c1828a13fcdcafe80146ebe5287302068d3"
+  },
+  {
+    "path": "Scripts/make_contact.py",
+    "bytes": 1737,
+    "sha256": "7fec4c1a7d4073133c50ce07832021665ce922edc66b856aa41cf127da481c08"
+  },
+  {
+    "path": "Scripts/package_delivery.py",
+    "bytes": 9827,
+    "sha256": "7ebf4390784d8751cbce373eca2cca85734951ff2e5e3e99d582af290009acc1"
+  },
+  {
+    "path": "Scripts/verify_exports.py",
+    "bytes": 1893,
+    "sha256": "491b15586ac04b5e584184c2fd43db95925abd778156e6ddcc991af565223613"
+  },
+  {
+    "path": "verification.json",
+    "bytes": 3338,
+    "sha256": "2e87cd120b1a92d3abd4b97410a7718f796f06fd9952f372cd83cb53085a3084"
+  },
+  {
+    "path": "WitchGarden_Library.blend",
+    "bytes": 17485982,
+    "sha256": "517acf20790b99c39550ec7b73eb7c433be1ec69be8cb5f6f0590c67b8b19f6f"
+  }
+]

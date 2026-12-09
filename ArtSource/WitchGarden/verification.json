@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-02",
+  "pass": true,
+  "assets": [
+    {
+      "asset": "WG_01_Greenhouse",
+      "pass": true,
+      "vertices": 113723,
+      "triangles": 223844,
+      "meshes": 389,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_02_StarTree",
+      "pass": true,
+      "vertices": 981616,
+      "triangles": 1641332,
+      "meshes": 184,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_03_VineBridge",
+      "pass": true,
+      "vertices": 41924,
+      "triangles": 82152,
+      "meshes": 320,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_04_FloatingIsland",
+      "pass": true,
+      "vertices": 38324,
+      "triangles": 74784,
+      "meshes": 377,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_05_Moonbell",
+      "pass": true,
+      "vertices": 63038,
+      "triangles": 124768,
+      "meshes": 1,
+      "pivot_empties": 0,
+      "shape_keys": [
+        "Basis",
+        "WindSway"
+      ],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_06_Sunlily",
+      "pass": true,
+      "vertices": 5430,
+      "triangles": 10600,
+      "meshes": 38,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_07_Wisteria",
+      "pass": true,
+      "vertices": 158054,
+      "triangles": 313304,
+      "meshes": 644,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_08_MoonwaterCan",
+      "pass": true,
+      "vertices": 9031,
+      "triangles": 16860,
+      "meshes": 53,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_09_SunMirrorAltar",
+      "pass": true,
+      "vertices": 19091,
+      "triangles": 37208,
+      "meshes": 104,
+      "pivot_empties": 3,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_10_StarLantern",
+      "pass": true,
+      "vertices": 3584,
+      "triangles": 6840,
+      "meshes": 51,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_11_ObservatoryGazebo",
+      "pass": true,
+      "vertices": 56397,
+      "triangles": 110412,
+      "meshes": 132,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_12_BrassTelescope",
+      "pass": true,
+      "vertices": 10971,
+      "triangles": 21012,
+      "meshes": 58,
+      "pivot_empties": 1,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_13_StoneKit",
+      "pass": true,
+      "vertices": 1338,
+      "triangles": 2560,
+      "meshes": 15,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    },
+    {
+      "asset": "WG_14_FairyWitch",
+      "pass": true,
+      "vertices": 43585,
+      "triangles": 86052,
+      "meshes": 155,
+      "pivot_empties": 0,
+      "shape_keys": [],
+      "nonfinite_vertices": 0
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+newmtl LumiMat0
+Kd 1 1 1
+d 1.0
+map_Kd Tex0.png
+newmtl LumiMat1
+Kd 1 1 1
+d 1.0
+map_Kd Tex1.png
+newmtl LumiMat2
+Kd 1 1 1
+d 0.5
+map_Kd Tex2.png
+newmtl LumiMat3
+Kd 1 1 1
+d 0.5
+map_Kd Tex3.png
+newmtl LumiMat4
+Kd 1 1 1
+d 1.0
+map_Kd Tex4.png
+newmtl LumiMat5
+Kd 1 1 1
+d 1.0
+map_Kd Tex5.png
+newmtl LumiMat6
+Kd 1 1 1
+d 1.0
+map_Kd Tex0.png
+newmtl LumiMat7
+Kd 1 1 1
+d 1.0
+map_Kd Tex0.png
+newmtl LumiMat8
+Kd 1 1 1
+d 1.0
+map_Kd Tex0.png
+newmtl LumiMat9
+Kd 1 1 1
+d 1.0
+map_Kd Tex0.png
+newmtl LumiMat10
+Kd 1 1 1
+d 1.0
+map_Kd Tex7.png
+newmtl LumiMat11
+Kd 1 1 1
+d 1.0
+map_Kd Tex7.png
+newmtl LumiMat12
+Kd 1 1 1
+d 1.0
+map_Kd Tex7.png
+newmtl LumiMat13
+Kd 1 1 1
+d 1.0
+map_Kd Tex7.png
+newmtl LumiMat14
+Kd 1 1 1
+d 1.0
+map_Kd Tex7.png
+newmtl LumiMat15
+Kd 1 1 1
+d 1.0
+map_Kd Tex12.png
+newmtl LumiMat16
+Kd 1 1 1
+d 1.0
+map_Kd Tex13.png
+newmtl LumiMat17
+Kd 1 1 1
+d 1.0
+map_Kd Tex16.png
+newmtl LumiMat18
+Kd 1 1 1
+d 1.0
+map_Kd Tex13.png
+newmtl LumiMat19
+Kd 1 1 1
+d 1.0
+map_Kd Tex16.png
+newmtl LumiMat20
+Kd 1 1 1
+d 1.0
+map_Kd Tex18.png

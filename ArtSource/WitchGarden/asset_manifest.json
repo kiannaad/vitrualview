@@ -1,0 +1,184 @@
+[
+  {
+    "objects": 389,
+    "vertices": 113723,
+    "triangles": 223844,
+    "asset": "WG_01_Greenhouse",
+    "dimensions_m": [
+      6.3,
+      7.25,
+      5.875
+    ],
+    "source_objects": 389,
+    "fbx": "Exports/WG_01_Greenhouse.fbx"
+  },
+  {
+    "objects": 184,
+    "vertices": 981616,
+    "triangles": 1641332,
+    "asset": "WG_02_StarTree",
+    "dimensions_m": [
+      9.1739,
+      9.0254,
+      7.1951
+    ],
+    "source_objects": 184,
+    "fbx": "Exports/WG_02_StarTree.fbx"
+  },
+  {
+    "objects": 320,
+    "vertices": 41924,
+    "triangles": 82152,
+    "asset": "WG_03_VineBridge",
+    "dimensions_m": [
+      8.2847,
+      2.2,
+      2.15
+    ],
+    "source_objects": 320,
+    "fbx": "Exports/WG_03_VineBridge.fbx"
+  },
+  {
+    "objects": 377,
+    "vertices": 38324,
+    "triangles": 74784,
+    "asset": "WG_04_FloatingIsland",
+    "dimensions_m": [
+      10.441,
+      10.4582,
+      5.1199
+    ],
+    "source_objects": 377,
+    "fbx": "Exports/WG_04_FloatingIsland.fbx"
+  },
+  {
+    "objects": 1,
+    "vertices": 63038,
+    "triangles": 124768,
+    "asset": "WG_05_Moonbell",
+    "dimensions_m": [
+      0.5597,
+      0.3312,
+      0.978
+    ],
+    "source_objects": 1,
+    "fbx": "Exports/WG_05_Moonbell.fbx"
+  },
+  {
+    "objects": 38,
+    "vertices": 5430,
+    "triangles": 10600,
+    "asset": "WG_06_Sunlily",
+    "dimensions_m": [
+      0.4905,
+      0.4378,
+      0.9884
+    ],
+    "source_objects": 38,
+    "fbx": "Exports/WG_06_Sunlily.fbx"
+  },
+  {
+    "objects": 644,
+    "vertices": 158054,
+    "triangles": 313304,
+    "asset": "WG_07_Wisteria",
+    "dimensions_m": [
+      1.1852,
+      0.32,
+      1.1825
+    ],
+    "source_objects": 644,
+    "fbx": "Exports/WG_07_Wisteria.fbx"
+  },
+  {
+    "objects": 53,
+    "vertices": 9031,
+    "triangles": 16860,
+    "asset": "WG_08_MoonwaterCan",
+    "dimensions_m": [
+      0.7952,
+      0.4244,
+      0.59
+    ],
+    "source_objects": 53,
+    "fbx": "Exports/WG_08_MoonwaterCan.fbx"
+  },
+  {
+    "objects": 104,
+    "vertices": 19091,
+    "triangles": 37208,
+    "asset": "WG_09_SunMirrorAltar",
+    "dimensions_m": [
+      1.41,
+      1.4,
+      1.822
+    ],
+    "source_objects": 107,
+    "fbx": "Exports/WG_09_SunMirrorAltar.fbx"
+  },
+  {
+    "objects": 51,
+    "vertices": 3584,
+    "triangles": 6840,
+    "asset": "WG_10_StarLantern",
+    "dimensions_m": [
+      0.4197,
+      0.38,
+      0.883
+    ],
+    "source_objects": 51,
+    "fbx": "Exports/WG_10_StarLantern.fbx"
+  },
+  {
+    "objects": 132,
+    "vertices": 56397,
+    "triangles": 110412,
+    "asset": "WG_11_ObservatoryGazebo",
+    "dimensions_m": [
+      4.3,
+      4.3,
+      4.195
+    ],
+    "source_objects": 132,
+    "fbx": "Exports/WG_11_ObservatoryGazebo.fbx"
+  },
+  {
+    "objects": 58,
+    "vertices": 10971,
+    "triangles": 21012,
+    "asset": "WG_12_BrassTelescope",
+    "dimensions_m": [
+      0.8827,
+      1.0574,
+      1.5338
+    ],
+    "source_objects": 59,
+    "fbx": "Exports/WG_12_BrassTelescope.fbx"
+  },
+  {
+    "objects": 15,
+    "vertices": 1338,
+    "triangles": 2560,
+    "asset": "WG_13_StoneKit",
+    "dimensions_m": [
+      3.325,
+      2.75,
+      1.515
+    ],
+    "source_objects": 15,
+    "fbx": "Exports/WG_13_StoneKit.fbx"
+  },
+  {
+    "objects": 155,
+    "vertices": 43585,
+    "triangles": 86052,
+    "asset": "WG_14_FairyWitch",
+    "dimensions_m": [
+      0.9793,
+      0.748,
+      1.432
+    ],
+    "source_objects": 155,
+    "fbx": "Exports/WG_14_FairyWitch.fbx"
+  }
+]

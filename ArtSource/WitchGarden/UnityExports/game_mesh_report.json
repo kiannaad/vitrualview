@@ -1,0 +1,88 @@
+{
+  "assets": [
+    {
+      "asset": "WG_01_Greenhouse",
+      "mesh_groups": 6,
+      "vertices": 112980,
+      "triangles": 223124
+    },
+    {
+      "asset": "WG_02_StarTree",
+      "mesh_groups": 6,
+      "vertices": 160942,
+      "triangles": 150004
+    },
+    {
+      "asset": "WG_03_VineBridge",
+      "mesh_groups": 6,
+      "vertices": 41232,
+      "triangles": 80968
+    },
+    {
+      "asset": "WG_04_FloatingIsland",
+      "mesh_groups": 4,
+      "vertices": 37620,
+      "triangles": 73376
+    },
+    {
+      "asset": "WG_05_Moonbell",
+      "mesh_groups": 7,
+      "vertices": 11744,
+      "triangles": 22432
+    },
+    {
+      "asset": "WG_06_Sunlily",
+      "mesh_groups": 4,
+      "vertices": 5252,
+      "triangles": 10280
+    },
+    {
+      "asset": "WG_07_Wisteria",
+      "mesh_groups": 6,
+      "vertices": 46428,
+      "triangles": 90488
+    },
+    {
+      "asset": "WG_08_MoonwaterCan",
+      "mesh_groups": 4,
+      "vertices": 8501,
+      "triangles": 16300
+    },
+    {
+      "asset": "WG_09_SunMirrorAltar",
+      "mesh_groups": 12,
+      "vertices": 18824,
+      "triangles": 36936
+    },
+    {
+      "asset": "WG_10_StarLantern",
+      "mesh_groups": 4,
+      "vertices": 3567,
+      "triangles": 6834
+    },
+    {
+      "asset": "WG_11_ObservatoryGazebo",
+      "mesh_groups": 5,
+      "vertices": 56206,
+      "triangles": 110140
+    },
+    {
+      "asset": "WG_12_BrassTelescope",
+      "mesh_groups": 6,
+      "vertices": 10734,
+      "triangles": 20724
+    },
+    {
+      "asset": "WG_13_StoneKit",
+      "mesh_groups": 2,
+      "vertices": 1292,
+      "triangles": 2512
+    },
+    {
+      "asset": "WG_14_FairyWitch",
+      "mesh_groups": 15,
+      "vertices": 43487,
+      "triangles": 85860
+    }
+  ]
+}

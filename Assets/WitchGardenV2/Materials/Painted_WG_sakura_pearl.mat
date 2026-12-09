@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Painted_WG_sakura_pearl
+  m_Shader: {fileID: 4800000, guid: a51833e96639e404d8e0dc053dfc37e5, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Hanging: 0
+    - _Metallic: 0
+    - _OutlineWidth: 0
+    - _PlantHeight: 6
+    - _Roughness: 0.8
+    - _Softness: 0.25
+    - _Surface: 3
+    - _Touch: 0
+    - _Translucency: 0.7
+    - _Variation: 0.04
+    - _VertexColorStrength: 0
+    - _WindStrength: 0.26
+    m_Colors:
+    - _Color: {r: 1, g: 0.79, b: 0.87, a: 1}
+    - _EmissionColor: {r: 0.05, g: 0.012, b: 0.022, a: 1}
+    - _OutlineColor: {r: 0.035, g: 0.025, b: 0.089999996, a: 1}
+    - _RimColor: {r: 0.35, g: 0.22, b: 0.32, a: 1}
+    - _ShadeColor: {r: 0.18, g: 0.19, b: 0.29, a: 1}
+    - _TouchDirection: {r: 1, g: 0, b: 0.3, a: 0}
+  m_BuildTextureStacks: []
